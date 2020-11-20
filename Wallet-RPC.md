@@ -1,0 +1,1 @@
+https://github.com/darmaproject/wiki/blob/master/Wallet-RPC-Documentation.md
