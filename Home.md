@@ -33,8 +33,8 @@ Android Wallet: https://github.com/darmaproject/darma_android-v2
 MainNet Program: https://github.com/darmaproject/darmasuite-v2  
 TestNet Program: https://github.com/darmaproject/darma-testnet/releases  
 Exchagne API: https://github.com/darmaproject/wiki/blob/master/exchange-api.md  
-Daemon RPC: https://github.com/darmaproject/wiki/blob/master/Daemon-RPC-documentation.md
-Wallet RPC: https://github.com/darmaproject/wiki/blob/master/Wallet-RPC-Documentation.md  
+Daemon RPC: https://github.com/darmaproject/wiki/blob/master/Daemon-RPC-documentation.md  
+Wallet RPC: https://github.com/darmaproject/wiki/blob/master/Wallet-RPC-Documentation.md    
 White Paper: https://github.com/darmaproject/WhitePaper  
 
 ## Community Introduction
