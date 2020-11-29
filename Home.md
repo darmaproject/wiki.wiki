@@ -36,6 +36,7 @@ Exchagne API: https://github.com/darmaproject/wiki/blob/master/exchange-api.md
 Daemon RPC: https://github.com/darmaproject/wiki/blob/master/Daemon-RPC-documentation.md  
 Wallet RPC: https://github.com/darmaproject/wiki/blob/master/Wallet-RPC-Documentation.md    
 White Paper: https://github.com/darmaproject/WhitePaper  
+Mascot: https://github.com/darmaproject/Prometheus/blob/main/README.md  
 
 ## Community Introduction
 The Darma Cash Project community is made up of enthusiasts who agree with our ideas. Any member of the community has no direct relationship with the Darma Cash Project.
