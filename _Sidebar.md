@@ -9,7 +9,8 @@ Basics
 * [JavaScript API](https://github.com/darmaproject/darma.js)
 * [WASM](https://github.com/darmaproject/darma-wasm)
 * [Dwarf](https://github.com/darmaproject/dwarf)
-* [DarmaCash Omni Token]( https://github.com/darmaproject/wiki/wiki/DarmaCash-Omni-Token)
+* [DarmaCash Omni Token](https://github.com/darmaproject/wiki/wiki/DarmaCash-Omni-Token)
+* [DarmaCash Omni Token Wallet API](https://github.com/darmaproject/wiki/wiki/DarmaCash-Omni-Token-Wallet-API)  
 
 Tech
 * [Darma Cash (DMCH) Block DAG Technology](https://github.com/darmaproject/wiki/wiki/Darma-Cash-(DMCH)-Block-DAG-Technology)
