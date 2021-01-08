@@ -5,7 +5,7 @@
 
 Input:
 
-```json
+```
 {
 	uint64 `json:"amount"`
 	string `json:"symbol"`
@@ -25,7 +25,7 @@ Input:
 
 Output:
 
-```json
+```
 {
 		uint64 `json:"fee"`
 		string `json:"tx_key"`
@@ -37,7 +37,7 @@ Output:
 
 Example:
 
-```json
+```
 {
 	"jsonrpc":"2.0",
 	"method": "issue_token",
@@ -66,7 +66,7 @@ Input:
 
 
 
-```json
+```
 {
 	[]Destination `json:"destinations"`
 	uint64        `json:"fee"`
@@ -83,7 +83,7 @@ Input:
 
 Output:  
 
-```json
+```
 {
 		 uint64 `json:"fee"`
 		 string `json:"tx_key"`
@@ -95,7 +95,7 @@ Output:
 
 Example:
 
-```json
+```
 {
 	"jsonrpc":"2.0",
 	"method": "transfer_token",
@@ -119,7 +119,7 @@ For more information, please check [`transfer`](https://github.com/darmaproject/
 
 Example:
 
-```json
+```
 {
 	"jsonrpc":"2.0",
 	"method": "list_token",
@@ -132,7 +132,7 @@ Example:
 
 Input:
 
-```json
+```
 {
 		Symbol string
 }
@@ -140,7 +140,7 @@ Input:
 
 Output:
 
-```json
+```
 {
 	string `json:"symbol"`
 	string `json:"id"`
@@ -151,7 +151,7 @@ Output:
 
 Example:
 
-```json
+```
 {
 	"jsonrpc":"2.0",
 	"method": "token_balance",
@@ -167,7 +167,7 @@ For more information, please check [`getbalance`](https://github.com/darmaprojec
 
 Input:
 
-```json
+```
 {
 	bool   `json:"in"`
 	bool   `json:"out"`
@@ -184,7 +184,7 @@ Input:
 
 Output:
 
-```json
+```
 {
 		 []TransferDetails `json:"in"`
 		 []TransferDetails `json:"out"`
@@ -196,7 +196,7 @@ Output:
 
 Example:
 
-```json
+```
 {
 	"jsonrpc":"2.0",
 	"method": "get_token_transfers",
